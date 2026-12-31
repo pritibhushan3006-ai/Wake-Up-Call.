@@ -20,7 +20,6 @@ If saving fails with a permission error, give the Cloud Run service account the 
 `npm install && npm test`
 
 Built with help from AI (Claude).
-
 ## Backups
 `gcloud firestore backups schedules create --database='(default)' --recurrence=daily --retention=7d`
 
