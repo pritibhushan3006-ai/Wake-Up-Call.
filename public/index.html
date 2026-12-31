@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wake Up Call</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#ffc83d">
+</head>
+<body>
+<header>
+  <h1>Wake Up Call</h1>
+  <label>Language <select id="lang"><option value="mr">मराठी</option><option value="hi">हिन्दी</option><option value="en">English</option></select></label>
+  <label><input type="checkbox" id="voice" checked> Voice</label>
+</header>
+<main id="main" aria-live="polite"></main>
+<p id="msg" role="alert"></p>
+<footer><a href="/privacy.html">Privacy and terms</a></footer>
+<script type="module" src="/main.js"></script>
+</body>
+</html>

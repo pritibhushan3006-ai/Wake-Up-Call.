@@ -1,0 +1,14 @@
+:root { color-scheme: light; --ink: #16213e; --bg: #fff; --sun: #ffc83d; --go: #0b6b3a; --stop: #a8101f; }
+body { font: 1.25rem/1.5 system-ui, sans-serif; color: var(--ink); background: var(--bg); max-width: 32rem; margin: auto; padding: 1rem; }
+header { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; border-bottom: .4rem solid var(--sun); padding-bottom: .5rem; }
+h1 { width: 100%; margin: 0; }
+button, input, select, a.call { font: inherit; min-height: 3rem; border-radius: .6rem; border: 2px solid var(--ink); padding: .4rem .8rem; box-sizing: border-box; }
+input[type=checkbox] { min-height: 0; width: 1.5rem; height: 1.5rem; }
+form label { display: block; margin: .8rem 0; }
+form input { display: block; width: 100%; }
+button, a.call { display: block; width: 100%; margin: .8rem 0; background: var(--bg); color: var(--ink); font-weight: 700; text-align: center; cursor: pointer; }
+button.big { min-height: 7rem; font-size: 1.8rem; background: var(--go); border-color: var(--go); color: #fff; }
+button.urgent, .warn { background: var(--stop); border-color: var(--stop); color: #fff; }
+.warn { padding: .8rem; border-radius: .6rem; }
+.code { font-size: 2.2rem; font-weight: 800; letter-spacing: .15em; }
+:focus-visible { outline: 4px solid var(--sun); outline-offset: 2px; }
