@@ -24,7 +24,12 @@ Built with help from AI (Claude).
 ## Backups
 `gcloud firestore backups schedules create --database='(default)' --recurrence=daily --retention=7d`
 
-## Limits
-- The grandparent's app must stay open with the screen on to ring.
-- A switched-off or offline phone cannot ring.
+## Please note
+- The web alarm rings only while the app is open on screen. Otherwise, use the Call button.
+- A switched-off phone cannot ring.
 - A tap means "reported", not proof. This is not an emergency or medical device.
+
+## Next steps
+This is an early version. An Android app can add alarms that ring when the phone is locked.
+
+Built with help from AI (Claude).
