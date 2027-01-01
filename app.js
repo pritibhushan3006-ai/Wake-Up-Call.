@@ -8,6 +8,7 @@ const FILES = {
   '/sw.js': ['sw.js', 'text/javascript'], '/manifest.json': ['manifest.json', 'application/manifest+json'],
   '/icon.svg': ['icon.svg', 'image/svg+xml'],
     '/icon-192.png': ['icon-192.png', 'image/png'], '/icon-512.png': ['icon-512.png', 'image/png'],
+    '/.well-known/assetlinks.json': ['assetlinks.json', 'application/json'],
 };
 const HEADERS = {
   'Content-Security-Policy': "default-src 'self'; frame-ancestors 'none'; base-uri 'none'",
